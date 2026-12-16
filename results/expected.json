@@ -1,0 +1,17 @@
+{
+  "branch_scores": 1120,
+  "verified_updates": 160,
+  "nonzero_updates": 115,
+  "outcome_updates": 16,
+  "tokens_updates": 99,
+  "clipped": 14,
+  "review_evidence": 7,
+  "early_evidence": 21,
+  "timing_decisions": 245,
+  "excluded_identical": 257,
+  "excluded_multiple_options": 3,
+  "excluded_no_unique_anchor": 32,
+  "online_passed": 127,
+  "static_passed": 122,
+  "alone_passed": 126
+}

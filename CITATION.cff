@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research manuscript when referring to the results."
+title: "Can a Frozen LLM Agent Improve Itself? Reinforcement Learning over a Memory–Tool Joint Graph"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Chichi
+repository-code: "https://github.com/chichizhang0510/RL-self-improving-agents-with-frozen-llms"

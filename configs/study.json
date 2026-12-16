@@ -1,0 +1,50 @@
+{
+  "study": "140b",
+  "source": "Four-stream extension of study 137",
+  "registered_at": "2026-12-16T06:16:31Z",
+  "scope": "Previously exposed development tasks, one order per stream",
+  "sampling_seed": "appworld-gap137-extension-20261215-v1",
+  "order": "stream.csv",
+  "applications": [
+    "GM",
+    "VE",
+    "AM",
+    "SP"
+  ],
+  "tasks_per_application": 40,
+  "early_same_graph_per_application": 10,
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "reasoning": false,
+  "maximum_completion_tokens_per_request": 400,
+  "primary": "R",
+  "controls": [
+    "C0",
+    "NO_QUERY"
+  ],
+  "navigation_pair": [
+    "B",
+    "BX"
+  ],
+  "review_pair": [
+    "L",
+    "B"
+  ],
+  "early_pair": [
+    "E",
+    "L"
+  ],
+  "epsilon": 0,
+  "follow_before_first_read": 8,
+  "learning_rate": 1,
+  "step_norm_cap": 0.5,
+  "minimum_prior_similarity": 0.2,
+  "minimum_consistent_savings": 2,
+  "savings_threshold": 0.025,
+  "measured_token_scale": 200000,
+  "terminal_penalty_ceiling": 0.25,
+  "nominal_usd_per_million_tokens": {
+    "input": 0.27,
+    "output": 1.1
+  }
+}
